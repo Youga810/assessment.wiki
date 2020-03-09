@@ -6,4 +6,4 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[](Result)
+[https://github.com/Youga810/assessment.wiki.git](Result)
